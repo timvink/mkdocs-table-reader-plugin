@@ -2,6 +2,12 @@
 
 Releases before 4.0.1 are described in the [GitHub releases](https://github.com/timvink/mkdocs-table-reader-plugin/releases).
 
+## Unreleased
+
+Project maintenance:
+
+- Python 3.10 is no longer supported. It reached end of life in October 2026.
+
 ## 4.0.3
 
 Bug fixes:

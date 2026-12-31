@@ -16,13 +16,12 @@ license = { text = "MIT" }
 description="MkDocs plugin to directly insert tables from files into markdown."
 readme = { file = "README.md", content-type = "text/markdown" }
 
-requires-python=">=3.10"
+requires-python=">=3.11"
 
 classifiers=[
     "Operating System :: OS Independent",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -105,8 +104,7 @@ extend-exclude = [
         "*.txt",
 ]
 
- #supported for python 3.10
-target-version = "py310" 
+target-version = "py311" 
 
 # Always autofix
 fix = true
@@ -122,7 +120,7 @@ dev = [
     "mkdocs-markdownextradata-plugin>=0.2.6",
     "mkdocs-material>=9.6.9",
     "openpyxl>=3.1.5",
-    "pyarrow>=17.0.0",
+    "pyarrow>=26.0.1",
     # used by pd.read_spss(). There is no Windows wheel for Python 3.15 yet,
     # and the source build needs iconv. tests/test_build.py skips without it.
     "pyreadstat>=1.2.8; python_version < '3.15' or sys_platform != 'win32'",
@@ -130,7 +128,7 @@ dev = [
     "pytest-cov>=5.0.0",
     "ruff",
     # used by pd.read_hdf()
-    "tables>=3.9.2",
+    "tables>=3.12.0",
     "xlrd>=1.0.0",
 ]
 
