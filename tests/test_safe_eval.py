@@ -127,3 +127,17 @@ def test_parseargkwarg_nested_values():
     args, kwargs = parse_argkwarg("'table.csv', dtype={'a': 'str', 'b': 'int'}")
     assert args == ["table.csv"]
     assert kwargs == {"dtype": {"a": "str", "b": "int"}}
+
+
+def test_parseargkwarg_escaped_quote_and_comma_in_filename():
+    args, kwargs = parse_argkwarg(r"'O\'Reilly, Inc.csv', sep=','")
+
+    assert args == ["O'Reilly, Inc.csv"]
+    assert kwargs == {"sep": ","}
+
+
+def test_parseargkwarg_closes_quote_after_escaped_backslash():
+    args, kwargs = parse_argkwarg(r"'folder\\', sep=','")
+
+    assert args == ["folder\\"]
+    assert kwargs == {"sep": ","}

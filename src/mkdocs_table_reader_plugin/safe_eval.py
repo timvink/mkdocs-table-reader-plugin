@@ -71,11 +71,16 @@ def scan(input_str: str):
     """
     in_quotes = False
     quote_char = ""
+    escaped = False
     depth = 0
 
     for position, char in enumerate(input_str):
         if in_quotes:
-            if char == quote_char:
+            if escaped:
+                escaped = False
+            elif char == "\\":
+                escaped = True
+            elif char == quote_char:
                 in_quotes = False
                 quote_char = ""
         elif char in "\"'":
