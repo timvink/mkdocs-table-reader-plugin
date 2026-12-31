@@ -2,6 +2,12 @@
 
 Releases before 4.0.1 are described in the [GitHub releases](https://github.com/timvink/mkdocs-table-reader-plugin/releases).
 
+## 4.0.3
+
+Bug fixes:
+
+- A quoted argument can now contain an escaped quote. `{{ read_csv('O\'Reilly, Inc.csv', sep=',') }}` raised a `SyntaxError` before. Thanks @laoyuansu ([#98](https://github.com/timvink/mkdocs-table-reader-plugin/pull/98)).
+
 ## 4.0.2
 
 Bug fixes:
